@@ -1,7 +1,7 @@
 ### Commands
 Creating the NextJS application.
 ```
-create-next-app --ts --tailwind --eslint
+npx create-next-app --ts --tailwind --eslint
 ```
 installing packages
 ```
