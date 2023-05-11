@@ -1,1 +1,7 @@
-references
+- [Recharts: visualizing library](https://recharts.org/en-US/examples)
+- [SheetsJS: file parser](https://github.com/SheetJS/sheetjs)
+- [SheetsJS Gitea version](https://git.sheetjs.com/sheetjs/sheetjs)
+- [Filesac: quality of life file system package](https://www.npmjs.com/package/filesac)
+- [Insanely basic login guide](https://blog.logrocket.com/guide-cookies-next-js/)
+- [Dockerizing a NextJS app](https://www.youtube.com/watch?v=7vBUbpbl-JA)
+- [Deploying a NextJS app through the vercel CLI](https://www.youtube.com/watch?v=4DbNUJ-9_U4)
