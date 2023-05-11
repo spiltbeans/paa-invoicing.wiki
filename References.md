@@ -5,3 +5,7 @@
 - [Insanely basic login guide](https://blog.logrocket.com/guide-cookies-next-js/)
 - [Dockerizing a NextJS app](https://www.youtube.com/watch?v=7vBUbpbl-JA)
 - [Deploying a NextJS app through the vercel CLI](https://www.youtube.com/watch?v=4DbNUJ-9_U4)
+- [Docx example](https://runkit.com/dolanmiu/docx-demo10)
+- [Docx documentation](https://docx.js.org/#/?id=welcome)
+- [Docx specific styling](https://github.com/dolanmiu/docx/tree/29f421686fc5e0d0bd1aa6ef7c2d639d3ec1c26e/docs/usage)
+- [Xlsx documentation](https://www.npmjs.com/package/xlsx)
